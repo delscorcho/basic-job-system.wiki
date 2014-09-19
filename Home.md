@@ -12,4 +12,4 @@ Features include:
 
 Examples and unit tests exist, but I need to de-crud them before submitting.
 
-**Bug fixes, suggestions, complaints, and in general any knowledge I do not possess** is more than welcome. I'm not an expert on the subject. Please provide feedback!
+**Bug fixes, suggestions, complaints, and in general any knowledge I do not possess** is more than welcome. This isn't something I've iterated on, and certainly wouldn't consider myself an expert. Please provide feedback!
