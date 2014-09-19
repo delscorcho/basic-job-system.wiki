@@ -11,3 +11,5 @@ Features include:
 - Bare-bones but useful "profiler", which shows a timeline for each worker with utilization over time. Jobs can be submitted with an optional "debug character", which allows one to visualize when specific jobs were running, for how long, and on which workers.
 
 Examples and unit tests exist, but I need to de-crud them before submitting.
+
+**Bug fixes, suggestions, complaints, and in general any knowledge I do not possess** is more than welcome. Please provide feedback.
