@@ -1,1 +1,11 @@
-Welcome to the basic-job-system wiki!
+Implements a typical job system using C++11 components.
+
+Features include
+- Simple interfaces for submitting, waiting on, and canceling jobs.
+- Easy-to-configure affinities and policies for each worker.
+- Basic work-stealing algorithm, enabling internal load-balancing between worker threads.
+- Full support for job dependency graphs (DAGs).
+- External thread-assist: Any thread outside of the worker pool can temporarily join the pool to help process work until some particular job is complete. It's shocking how many production job systems lack this.
+- Bare-bones but useful "profiler", which shows a timeline for each worker with utilization over time. Jobs can be submitted with an optional "debug character", which allows one to visualize when specific jobs were running, for how long, and on which workers.
+
+Examples and unit tests exist, but I need to de-crud them before submitting.
