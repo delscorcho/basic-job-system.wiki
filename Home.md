@@ -1,6 +1,6 @@
 ## Basic C++ Job System (Requires C++11)
 
-Implements a typical job system using C++11 components.
+Implements a typical job system with features I've found useful in practice (Games, mostly).
 
 Features include
 - Simple interfaces for submitting, waiting on, and canceling jobs.
