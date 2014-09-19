@@ -3,7 +3,7 @@
 Implements a typical job system with features I've found useful in practice (Games, mostly).
 
 Features include
-- Simple interfaces for submitting, waiting on, and canceling jobs.
+- Simple interfaces for submitting, monitoring, and canceling jobs.
 - Easy-to-configure affinities and policies for each worker.
 - Basic work-stealing algorithm, enabling internal load-balancing between worker threads.
 - Full support for job dependency graphs (DAGs).
