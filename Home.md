@@ -7,6 +7,7 @@ Features include:
 - Easy-to-configure affinities and policies for each worker.
 - Basic work-stealing algorithm, enabling internal load-balancing between worker threads.
 - Full support for job dependency graphs (DAGs).
+- Ability to affinitize specific jobs to a subset of workers.
 - External thread-assist: Any thread outside of the worker pool can temporarily join the pool to help process work until some particular job is complete. It's shocking how many production job systems lack this.
 - Bare-bones but useful "profiler", which shows a timeline for each worker with utilization over time. Jobs can be submitted with an optional "debug character", which allows one to visualize when specific jobs were running, for how long, and on which workers.
 
