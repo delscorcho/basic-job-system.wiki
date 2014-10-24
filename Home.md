@@ -8,7 +8,7 @@ Features include:
 - Basic work-stealing algorithm, enabling internal load-balancing between worker threads. Lock-based; could certainly be improved.
 - Full support for job dependency graphs.
 - Ability to affinitize specific jobs to a subset of workers. Useful for maximizing data-sharing across cores sharing a cache, and minimizing sharing across cores/modules that don't share cache. Job systems usually suffer from cache-related performance problems on some platforms.
-- External thread-assist: Any thread outside of the worker pool can temporarily assist in job processing until some particular job is complete. It's shocking how many production job systems lack this, leaving the producer thread to block/wait for jobs to be completed by the worker pool.
+- External thread-assist: Any thread outside of the worker pool can temporarily assist in job processing until some particular job is complete. A surprising percentage of production job systems lack this, leaving the producer thread to block/wait for jobs to be completed by the worker pool.
 - Bare-bones but useful "profiler", which shows a timeline for each worker with utilization over time. Jobs can be submitted with an optional "debug character", which allows one to visualize when specific jobs were running, for how long, and on which workers.
 
 Examples and unit tests exist, but I need to de-crud them before submitting.
