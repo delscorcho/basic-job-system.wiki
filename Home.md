@@ -13,4 +13,4 @@ Features include:
 
 Examples and unit tests exist, but I need to de-crud them before submitting.
 
-**Bug fixes, suggestions, complaints, and any knowledge I obviously lack** is more than welcome. This isn't something I've iterated on, and certainly wouldn't consider myself an expert. Please provide feedback!
+**Bug fixes, suggestions, complaints, and any knowledge I obviously lack** is more than welcome. This isn't something I've iterated on heavily, and certainly wouldn't consider myself an expert. Please provide feedback!
